@@ -1,0 +1,27 @@
+mlruns/
+__pycache__/
+
+.env
+.env.*
+!.env.example
+logs/
+__pycache__/
+.DS_Store
+
+# Keep local experiments and raw material out of source releases.
+!requirements.txt
+*.ipynb
+.ipynb_checkpoints/
+*.csv
+*.parquet
+*.pkl
+*.pt
+*.pth
+*.onnx
+*.jpg
+*.jpeg
+*.png
+*.zip
+Dataset/
+RayResults/
+.venv/
